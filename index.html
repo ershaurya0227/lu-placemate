@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LU PlaceMate — Placement portal concept</title>
+<meta name="description" content="Student project: job drives, applications and placement records for University of Lucknow students, the Central Placement Cell and recruiters. Not an official university website.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23141310'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia,serif' font-size='24' fill='%23fdfcf7'%3ELU%3C/text%3E%3Crect x='10' y='50' width='44' height='3' fill='%23b42318'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#fdfcf7">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700&family=Rozha+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="notice-bar"><p>Student project. Not an official University of Lucknow website.</p></div>
+  <div class="header-inner">
+    <a class="brand" href="#home" aria-label="LU PlaceMate home"><span class="brand-mark" aria-hidden="true">LU</span><span class="brand-text">LU PlaceMate<small lang="hi">लखनऊ विश्वविद्यालय के छात्रों के लिए</small></span></a>
+    <button id="menuBtn" class="menu-btn" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Open menu">Menu</button>
+    <nav id="primaryNav" class="primary-nav" aria-label="Primary">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#jobs">Jobs</a>
+      <a href="#programmes">Programmes</a><a href="#events">Events</a><a href="#contact">Contact</a>
+      <span id="authNav" class="auth-nav"></span>
+      <button id="themeBtn" class="btn btn-ghost btn-small" type="button" aria-label="Switch colour theme">Dark theme</button>
+    </nav>
+  </div>
+</header>
+<main id="main" class="page" tabindex="-1"><p class="loading" role="status">Loading LU PlaceMate…</p></main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div><p class="footer-brand">LU PlaceMate</p>
+    <p>Student project. Not an official University of Lucknow website.</p>
+    <p>Sample jobs, events and companies are labelled as sample data.</p></div>
+    <nav aria-label="Footer"><a href="#home">Home</a><a href="#jobs">Jobs</a><a href="#events">Events</a><a href="#contact">Contact</a><a href="#login">Login</a></nav>
+    <div><p>Central Placement Cell, University of Lucknow, Lucknow 226007</p>
+    <p><a href="mailto:placement_cell@lkouniv.ac.in">placement_cell@lkouniv.ac.in</a></p>
+    <button id="resetBtnFooter" class="btn btn-ghost btn-small" type="button">Reset demo data</button>
+    <p class="footer-note">Demo data stays in this browser only.</p></div>
+  </div>
+  <p class="colophon"><span class="colophon-mark">LU PlaceMate</span><span>Set in Rozha One and Mukta</span><span>Student project · Sample data throughout</span></p>
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<dialog id="confirmDialog" aria-labelledby="confirmTitle">
+  <h2 id="confirmTitle">Are you sure?</h2><p id="confirmText"></p>
+  <div class="dialog-actions"><button id="confirmNo" class="btn btn-ghost" type="button">Cancel</button>
+  <button id="confirmYes" class="btn btn-danger" type="button">Confirm</button></div>
+</dialog>
+<script src="users.js"></script>
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
